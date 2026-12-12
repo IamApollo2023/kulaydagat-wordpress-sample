@@ -583,3 +583,13 @@ a:hover { text-decoration-thickness: 0.14em; }
 	.kulaydagat-ribbon-list [aria-hidden="true"] { display: none; }
 	*, *::before, *::after { transition-duration: 0.01ms !important; }
 }
+
+/* Static (exported) copy: the form can't send, so say so above it. */
+.kulaydagat-static-note {
+	background: var(--k-mango);
+	color: var(--k-ink);
+	border-radius: 16px;
+	padding: 0.9rem 1.15rem;
+	margin: 0 0 1.5rem;
+	font-size: 0.98rem;
+}

@@ -59,6 +59,7 @@ for (const f of walk(OUT).filter(isText)) {
       t = t.replace('</body>', '<script>document.querySelectorAll("form.wpcf7-form").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();f.previousElementSibling&&f.previousElementSibling.scrollIntoView({behavior:"smooth",block:"center"})})})</script></body>');
     }
   }
+  t = t.replace(/<link rel='dns-prefetch' href='\/\/(localhost|127\.0\.0\.1)[^']*' \/>\n?/g, '');
   t = t.replaceAll(HOST, SITE).replaceAll(HOST.replaceAll('/', '\\/'), SITE.replaceAll('/', '\\/')).replaceAll('http://localhost:4451', SITE).replaceAll('http://127.0.0.1:4451', SITE);
   fs.writeFileSync(f, t);
 }
