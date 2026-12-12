@@ -1,0 +1,120 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "Kulaydagat (sample WordPress site)",
+    "description": "Fictional La Union illustration and brand studio, built as a WordPress block theme demo by Paolo Espero.",
+    "author": "Paolo Espero"
+  },
+  "landingPage": "/wp-admin/",
+  "login": true,
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "features": {
+    "networking": true
+  },
+  "steps": [
+    {
+      "step": "defineWpConfigConsts",
+      "consts": {
+        "DISALLOW_FILE_EDIT": true,
+        "WP_POST_REVISIONS": 10,
+        "WPCF7_AUTOP": false,
+        "KULAYDAGAT_DEMO": true
+      }
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "Kulaydagat",
+        "blogdescription": "Illustration and brand design in La Union",
+        "timezone_string": "Asia/Manila",
+        "permalink_structure": "/%postname%/",
+        "default_comment_status": "closed",
+        "default_ping_status": "closed"
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "wordpress.org/themes",
+        "slug": "twentytwentyfive"
+      },
+      "options": {
+        "activate": false
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "wordpress-seo"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "contact-form-7"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "contact-form-7-honeypot"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "simply-static"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "git:directory",
+        "url": "https://github.com/IamApollo2023/kulaydagat-wordpress-sample",
+        "ref": "main",
+        "refType": "branch",
+        "path": "plugins/kulaydagat-site"
+      },
+      "options": {
+        "targetFolderName": "kulaydagat-site",
+        "activate": true
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "git:directory",
+        "url": "https://github.com/IamApollo2023/kulaydagat-wordpress-sample",
+        "ref": "main",
+        "refType": "branch",
+        "path": "theme/kulaydagat"
+      },
+      "options": {
+        "targetFolderName": "kulaydagat",
+        "activate": true
+      }
+    },
+    {
+      "step": "writeFiles",
+      "writeToPath": "/kulaydagat-content",
+      "filesTree": {
+        "resource": "git:directory",
+        "url": "https://github.com/IamApollo2023/kulaydagat-wordpress-sample",
+        "ref": "main",
+        "refType": "branch",
+        "path": "content"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-load.php'; require '/kulaydagat-content/setup.php';"
+    }
+  ]
+}

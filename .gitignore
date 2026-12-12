@@ -1,0 +1,11 @@
+node_modules/
+static-export/
+dist/
+.impeccable/
+.claude/
+.vercel/
+PRODUCT.md
+assets-src/out/
+assets-src/fonts-src/
+.DS_Store
+shots/

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "Kulaydagat (sample WordPress site)",
+    "description": "Fictional La Union illustration and brand studio, built as a WordPress block theme demo by Paolo Espero.",
+    "author": "Paolo Espero"
+  },
+  "landingPage": "/",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "features": { "networking": true },
+  "steps": [
+    {
+      "step": "defineWpConfigConsts",
+      "consts": { "DISALLOW_FILE_EDIT": true, "WP_POST_REVISIONS": 10, "WPCF7_AUTOP": false, "KULAYDAGAT_DEMO": true }
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "Kulaydagat",
+        "blogdescription": "Illustration and brand design in La Union",
+        "timezone_string": "Asia/Manila",
+        "permalink_structure": "/%postname%/",
+        "default_comment_status": "closed",
+        "default_ping_status": "closed"
+      }
+    },
+    { "step": "installTheme", "themeData": { "resource": "wordpress.org/themes", "slug": "twentytwentyfive" }, "options": { "activate": false } },
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "wordpress-seo" } },
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "contact-form-7" } },
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "contact-form-7-honeypot" } },
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "simply-static" } },
+    { "step": "activatePlugin", "pluginPath": "kulaydagat-site/kulaydagat-site.php" },
+    { "step": "activateTheme", "themeFolderName": "kulaydagat" },
+    { "step": "runPHP", "code": "<?php require '/wordpress/wp-load.php'; require '/kulaydagat-content/setup.php';" }
+  ]
+}

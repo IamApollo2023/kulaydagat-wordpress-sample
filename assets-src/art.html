@@ -1,0 +1,214 @@
+<!doctype html>
+<!--
+  Project artwork for the Kulaydagat sample site. Every piece is invented
+  client work, drawn here in HTML/SVG and rendered to WebP by
+  scripts/make-art.mjs (one file per <section id>). Photos are CC0, see raw/CREDITS.md.
+-->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Gab;src:url(../theme/kulaydagat/assets/fonts/gabarito-latin-wght-normal.woff2);font-weight:400 900}
+@font-face{font-family:Shan;src:url(../theme/kulaydagat/assets/fonts/shantell-sans-latin-wght-normal.woff2);font-weight:300 800}
+@font-face{font-family:Bagel;src:url(fonts/bagel-fat-one.woff2)}
+@font-face{font-family:Lilita;src:url(fonts/lilita-one.woff2)}
+:root{--ink:#1d2b7a;--mango:#ffb23f;--coral:#ff6f59;--sea:#7fd3c7;--lilac:#cbb8ff;--sun:#ffd166;--leaf:#3fae8f;--cream:#fff5ec}
+*{box-sizing:border-box;margin:0}
+body{background:#888;display:flex;flex-wrap:wrap;gap:20px;padding:20px;font-family:Gab}
+section{width:560px;height:700px;position:relative;overflow:hidden;flex:none}
+.c{position:absolute;inset:0;display:grid;place-items:center}
+svg{display:block}
+.st{position:absolute;filter:drop-shadow(0 10px 12px rgba(29,43,122,.28))}
+.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+</style></head><body>
+
+<!-- 1. Mango Moon Bakeshop: brand identity, round badge on pink -->
+<section id="mango-moon" style="background:#ffc7d1">
+  <div class="c"><svg width="420" height="420" viewBox="0 0 420 420">
+    <defs><path id="arc" d="M210 210m-150 0a150 150 0 1 1 300 0a150 150 0 1 1 -300 0"/></defs>
+    <circle cx="210" cy="210" r="196" fill="#c2185b"/><circle cx="210" cy="210" r="182" fill="none" stroke="#ffe3e9" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+    <circle cx="210" cy="210" r="118" fill="#ffe3e9"/>
+    <text font-family="Lilita" font-size="34" letter-spacing="6" fill="#ffe3e9"><textPath href="#arc" startOffset="2%">MANGO MOON · BAKESHOP · SAN FERNANDO ·</textPath></text>
+    <path d="M232 128c-44 6-74 48-62 92 12 46 62 66 102 42-34 2-62-22-66-56-4-30 10-62 26-78z" fill="#ffb23f" stroke="#c2185b" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M226 132c10-16 30-20 44-10-12 12-30 16-44 10z" fill="#3fae8f" stroke="#c2185b" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="190" cy="214" r="5" fill="#c2185b"/><path d="M196 232q10 8 18 0" stroke="#c2185b" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <text x="210" y="300" text-anchor="middle" font-family="Shan" font-weight="700" font-size="22" fill="#c2185b">est. 2025</text>
+  </svg></div>
+</section>
+
+<!-- 2. Tambayan Coffee: packaging, coffee pouch on kraft -->
+<section id="tambayan-bag" style="background:#c9925a">
+  <div class="c"><svg width="380" height="560" viewBox="0 0 380 560">
+    <path d="M40 40h300l-6 470c0 12-10 22-22 22H68c-12 0-22-10-22-22z" fill="#1d2b7a"/>
+    <path d="M40 40h300v34H40z" fill="#16226a"/><path d="M60 57h260" stroke="#2c3b93" stroke-width="4" stroke-dasharray="10 8"/>
+    <circle cx="190" cy="230" r="96" fill="#ffd166"/>
+    <path d="M94 250c30-16 60 16 96 0s66-16 96 0v60H94z" fill="#7fd3c7"/><path d="M94 280c30-16 60 16 96 0s66-16 96 0v40H94z" fill="#3fae8f"/>
+    <circle cx="190" cy="230" r="96" fill="none" stroke="#fff5ec" stroke-width="8"/>
+    <text x="190" y="392" text-anchor="middle" font-family="Bagel" font-size="50" fill="#fff5ec">TAMBAYAN</text>
+    <text x="190" y="428" text-anchor="middle" font-family="Shan" font-weight="600" font-size="22" fill="#ffd166">coffee for long afternoons</text>
+    <rect x="96" y="452" width="188" height="44" rx="22" fill="#fff5ec"/>
+    <text x="190" y="481" text-anchor="middle" font-family="Gab" font-weight="800" font-size="17" letter-spacing="2" fill="#1d2b7a">BENGUET ARABICA</text>
+  </svg></div>
+</section>
+
+<!-- 3. Sunset Sprinters Run Club: merch, tee on cobalt -->
+<section id="sunset-sprinters" style="background:#1d2b7a">
+  <div class="c"><svg width="470" height="470" viewBox="0 0 470 470">
+    <path d="M150 40c20 26 50 36 85 36s65-10 85-36l120 52-36 96-54-20v270H120V168l-54 20-36-96z" fill="#fff5ec" stroke="#0f1752" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="235" cy="226" r="86" fill="#ff6f59"/>
+    <path d="M149 226h172" stroke="#fff5ec" stroke-width="6"/><path d="M160 252h150M174 276h122" stroke="#fff5ec" stroke-width="6" stroke-linecap="round"/>
+    <path d="M235 140a86 86 0 0 1 86 86H149a86 86 0 0 1 86-86z" fill="#ffb23f"/>
+    <text x="235" y="342" text-anchor="middle" font-family="Lilita" font-size="34" fill="#1d2b7a">SUNSET</text><text x="235" y="376" text-anchor="middle" font-family="Lilita" font-size="34" fill="#1d2b7a">SPRINTERS</text><text x="235" y="406" text-anchor="middle" font-family="Shan" font-weight="700" font-size="18" fill="#ff6f59">run club · thursdays</text>
+  </svg></div>
+</section>
+
+<!-- 4. Halo-Halo Haus: menu illustration -->
+<section id="halo-halo-haus" style="background:#cbb8ff">
+  <div style="position:absolute;left:44px;top:46px;right:44px">
+    <div style="font-family:Bagel;font-size:62px;line-height:.95;color:#1d2b7a">Halo-Halo<br>Haus</div>
+    <div style="font-family:Shan;font-weight:600;font-size:22px;color:#1d2b7a;margin-top:10px">mix everything. it's the rule.</div>
+  </div>
+  <img class="st" src="../theme/kulaydagat/assets/img/stickers/halo-halo.svg" style="width:300px;left:-10px;bottom:-14px;transform:rotate(-8deg)">
+  <div style="position:absolute;right:36px;bottom:44px;width:230px;background:#fff5ec;border-radius:22px;padding:22px 24px;font-family:Gab;color:#1d2b7a;transform:rotate(3deg);box-shadow:0 12px 24px rgba(29,43,122,.22)">
+    <div style="font-weight:800;font-size:18px;letter-spacing:2px;margin-bottom:10px">MENU</div>
+    <div style="display:flex;justify-content:space-between;font-size:18px;line-height:1.9"><span>Classic</span><b>₱120</b></div>
+    <div style="display:flex;justify-content:space-between;font-size:18px;line-height:1.9"><span>Ube overload</span><b>₱150</b></div>
+    <div style="display:flex;justify-content:space-between;font-size:18px;line-height:1.9"><span>Mango float</span><b>₱140</b></div>
+    <div style="font-family:Shan;font-size:14px;margin-top:8px;color:#ff6f59;font-weight:600">sample menu, prices made up</div>
+  </div>
+</section>
+
+<!-- 5. Tide Pool Records: album art -->
+<section id="tide-pool" style="background:#0f6f7a">
+  <svg class="c" width="560" height="700" viewBox="0 0 560 700" style="position:absolute;inset:0">
+    <circle cx="280" cy="300" r="140" fill="#ffd166"/>
+    <g fill="none" stroke-width="22" stroke-linecap="round">
+      <path d="M-20 400c60-40 120 40 180 0s120-40 180 0 120 40 180 0 120-40 180 0" stroke="#7fd3c7"/>
+      <path d="M-20 460c60-40 120 40 180 0s120-40 180 0 120 40 180 0 120-40 180 0" stroke="#fff5ec"/>
+      <path d="M-20 520c60-40 120 40 180 0s120-40 180 0 120 40 180 0 120-40 180 0" stroke="#ff6f59"/>
+    </g>
+    <text x="40" y="92" font-family="Lilita" font-size="64" fill="#fff5ec">TIDE POOL</text>
+    <text x="42" y="130" font-family="Shan" font-weight="600" font-size="24" fill="#ffd166">low tide sessions, vol. 2</text>
+    <text x="40" y="654" font-family="Gab" font-weight="700" font-size="18" letter-spacing="3" fill="#7fd3c7">SIDE A · 6 SONGS · 33 RPM</text>
+  </svg>
+</section>
+
+<!-- 6. Lola Ising's Longganisa: packaging label -->
+<section id="lola-ising" style="background:#fff0d6">
+  <div class="c"><svg width="470" height="470" viewBox="0 0 470 470">
+    <ellipse cx="235" cy="235" rx="210" ry="168" fill="#b3261e"/>
+    <ellipse cx="235" cy="235" rx="192" ry="150" fill="none" stroke="#ffd166" stroke-width="4"/>
+    <path d="M30 210h410l-24 34 24 34H30l24-34z" fill="#ffd166" stroke="#7a1712" stroke-width="5" stroke-linejoin="round"/>
+    <text x="235" y="256" text-anchor="middle" font-family="Bagel" font-size="40" fill="#7a1712">LONGGANISA</text>
+    <text x="235" y="168" text-anchor="middle" font-family="Shan" font-weight="800" font-size="46" fill="#fff0d6">Lola Ising's</text>
+    <text x="235" y="330" text-anchor="middle" font-family="Gab" font-weight="800" font-size="15" letter-spacing="3" fill="#ffd166">GARLICKY · SWEET · SINCE 1987</text>
+    <g fill="#ffd166"><circle cx="160" cy="364" r="5"/><circle cx="235" cy="364" r="5"/><circle cx="310" cy="364" r="5"/></g>
+  </svg></div>
+</section>
+
+<!-- 7. Pugo Plant Shop: sticker sheet -->
+<section id="pugo-stickers" style="background:#cfeee6">
+  <div style="position:absolute;inset:46px 40px;background:#fff;border-radius:26px;box-shadow:0 14px 28px rgba(29,43,122,.18)">
+    <div style="position:absolute;left:30px;top:24px;font-family:Lilita;font-size:34px;color:#1d6b55">PUGO PLANT SHOP</div>
+    <div style="position:absolute;left:30px;top:66px;font-family:Shan;font-size:18px;color:#1d6b55;font-weight:600">sticker sheet no. 3</div>
+    <img class="st" src="../theme/kulaydagat/assets/img/stickers/calamansi.svg" style="width:180px;left:24px;top:120px;transform:rotate(-8deg)">
+    <img class="st" src="../theme/kulaydagat/assets/img/stickers/sampaguita.svg" style="width:170px;right:28px;top:126px;transform:rotate(10deg)">
+    <img class="st" src="../theme/kulaydagat/assets/img/stickers/sun.svg" style="width:160px;left:44px;bottom:42px">
+    <img class="st" src="../theme/kulaydagat/assets/img/stickers/mango.svg" style="width:170px;right:40px;bottom:34px;transform:rotate(-6deg)">
+  </div>
+</section>
+
+<!-- 8. Ubasan Fair: event poster -->
+<section id="ubasan-fair" style="background:#5b2a86">
+  <svg width="560" height="700" viewBox="0 0 560 700" style="position:absolute;inset:0">
+    <path d="M300 120c10-40 40-60 80-60-6 40-40 60-80 60z" fill="#3fae8f"/><path d="M290 150c0-30 6-50 20-66" stroke="#2e1650" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <g fill="#9b7bdc" stroke="#2e1650" stroke-width="6">
+      <circle cx="250" cy="180" r="38"/><circle cx="326" cy="180" r="38"/><circle cx="212" cy="246" r="38"/><circle cx="288" cy="246" r="38"/><circle cx="364" cy="246" r="38"/>
+      <circle cx="250" cy="312" r="38"/><circle cx="326" cy="312" r="38"/><circle cx="288" cy="378" r="38"/>
+    </g>
+    <g fill="#fff" opacity=".5"><circle cx="238" cy="168" r="8"/><circle cx="314" cy="168" r="8"/><circle cx="276" cy="234" r="8"/></g>
+    <text x="280" y="508" text-anchor="middle" font-family="Bagel" font-size="88" fill="#ffd166">UBASAN</text>
+    <text x="280" y="560" text-anchor="middle" font-family="Lilita" font-size="46" fill="#fff5ec" letter-spacing="4">GRAPE FAIR</text>
+    <text x="280" y="628" text-anchor="middle" font-family="Shan" font-weight="600" font-size="24" fill="#cbb8ff">bauang · pick your own · march</text>
+  </svg>
+</section>
+
+<!-- 9. Sampaguita Skin: label illustration, bottle -->
+<section id="sampaguita-skin" style="background:#ffe7dc">
+  <div class="c"><svg width="300" height="600" viewBox="0 0 300 600">
+    <rect x="108" y="20" width="84" height="80" rx="10" fill="#1d2b7a"/>
+    <path d="M80 100h140c22 0 40 18 40 40v400c0 22-18 40-40 40H80c-22 0-40-18-40-40V140c0-22 18-40 40-40z" fill="#fffaf2" stroke="#e8c8b8" stroke-width="4"/>
+    <g fill="none" stroke="#1d2b7a" stroke-width="3">
+      <g transform="translate(150 230)"><ellipse cx="0" cy="-26" rx="12" ry="22"/><ellipse transform="rotate(72)" cx="0" cy="-26" rx="12" ry="22"/><ellipse transform="rotate(144)" cx="0" cy="-26" rx="12" ry="22"/><ellipse transform="rotate(216)" cx="0" cy="-26" rx="12" ry="22"/><ellipse transform="rotate(288)" cx="0" cy="-26" rx="12" ry="22"/><circle r="8" fill="#ffd166"/></g>
+      <g transform="translate(96 176) scale(.55)"><ellipse cx="0" cy="-26" rx="12" ry="22"/><ellipse transform="rotate(72)" cx="0" cy="-26" rx="12" ry="22"/><ellipse transform="rotate(144)" cx="0" cy="-26" rx="12" ry="22"/><ellipse transform="rotate(216)" cx="0" cy="-26" rx="12" ry="22"/><ellipse transform="rotate(288)" cx="0" cy="-26" rx="12" ry="22"/></g>
+      <g transform="translate(206 290) scale(.6)"><ellipse cx="0" cy="-26" rx="12" ry="22"/><ellipse transform="rotate(72)" cx="0" cy="-26" rx="12" ry="22"/><ellipse transform="rotate(144)" cx="0" cy="-26" rx="12" ry="22"/><ellipse transform="rotate(216)" cx="0" cy="-26" rx="12" ry="22"/><ellipse transform="rotate(288)" cx="0" cy="-26" rx="12" ry="22"/></g>
+      <path d="M150 270c-10 40-40 50-60 60M150 270c14 30 36 34 52 30"/>
+    </g>
+    <text x="150" y="390" text-anchor="middle" font-family="Gab" font-weight="800" font-size="24" letter-spacing="5" fill="#1d2b7a">SAMPAGUITA</text>
+    <text x="150" y="420" text-anchor="middle" font-family="Shan" font-weight="500" font-size="18" fill="#c06b52">calming body oil</text>
+    <text x="150" y="520" text-anchor="middle" font-family="Gab" font-weight="600" font-size="14" letter-spacing="3" fill="#1d2b7a">100 ML</text>
+  </svg></div>
+</section>
+
+<!-- 10. Bahay Kubo Books: surface pattern -->
+<section id="bahay-kubo-pattern" style="background:#ffd166">
+  <svg width="560" height="700" style="position:absolute;inset:0">
+    <defs><pattern id="pk" width="140" height="140" patternUnits="userSpaceOnUse">
+      <g transform="translate(14 18)"><path d="M10 50l40-36 40 36z" fill="#b5651d" stroke="#1d2b7a" stroke-width="4" stroke-linejoin="round"/><rect x="20" y="50" width="60" height="40" fill="#fff5ec" stroke="#1d2b7a" stroke-width="4"/><rect x="42" y="64" width="16" height="26" fill="#ff6f59"/><path d="M26 90v14M74 90v14" stroke="#1d2b7a" stroke-width="4"/></g>
+      <g transform="translate(84 98)"><path d="M0 22c8-20 30-26 46-14-8 18-30 24-46 14z" fill="#3fae8f" stroke="#1d2b7a" stroke-width="3"/></g>
+      <circle cx="120" cy="30" r="6" fill="#ff6f59"/>
+    </pattern></defs>
+    <rect width="560" height="700" fill="url(#pk)"/>
+  </svg>
+  <div style="position:absolute;left:40px;bottom:40px;background:#1d2b7a;color:#fff5ec;border-radius:999px;padding:14px 26px;font-family:Lilita;font-size:30px">BAHAY KUBO BOOKS</div>
+</section>
+
+<!-- 11. Gabi Market: night market signage -->
+<section id="gabi-market" style="background:#0f1752">
+  <svg width="560" height="700" style="position:absolute;inset:0">
+    <path d="M0 110q140 60 280 0t280 0" stroke="#fff5ec" stroke-width="3" fill="none" opacity=".5"/>
+    <g><g transform="translate(70 128)"><rect x="-22" y="0" width="44" height="58" rx="18" fill="#ff6f59"/><rect x="-14" y="-6" width="28" height="8" fill="#ffd166"/></g>
+    <g transform="translate(200 162)"><rect x="-22" y="0" width="44" height="58" rx="18" fill="#ffd166"/><rect x="-14" y="-6" width="28" height="8" fill="#ff6f59"/></g>
+    <g transform="translate(360 162)"><rect x="-22" y="0" width="44" height="58" rx="18" fill="#7fd3c7"/><rect x="-14" y="-6" width="28" height="8" fill="#ffd166"/></g>
+    <g transform="translate(490 128)"><rect x="-22" y="0" width="44" height="58" rx="18" fill="#cbb8ff"/><rect x="-14" y="-6" width="28" height="8" fill="#ff6f59"/></g></g>
+    <text x="280" y="390" text-anchor="middle" font-family="Bagel" font-size="110" fill="#ffd166">GABI</text>
+    <text x="280" y="460" text-anchor="middle" font-family="Lilita" font-size="56" letter-spacing="8" fill="#ff6f59">MARKET</text>
+    <text x="280" y="530" text-anchor="middle" font-family="Shan" font-weight="600" font-size="26" fill="#fff5ec">fridays, 6 pm till the food runs out</text>
+    <rect x="150" y="580" width="260" height="56" rx="28" fill="none" stroke="#7fd3c7" stroke-width="4"/>
+    <text x="280" y="617" text-anchor="middle" font-family="Gab" font-weight="800" font-size="20" letter-spacing="3" fill="#7fd3c7">SAN JUAN · ELYU</text>
+  </svg>
+</section>
+
+<!-- 12. Kulaydagat sticker drop: personal work -->
+<section id="sticker-drop" style="background:#ff6f59">
+  <img class="st" src="../theme/kulaydagat/assets/img/stickers/sun.svg" style="width:210px;left:-30px;top:-20px">
+  <img class="st" src="../theme/kulaydagat/assets/img/stickers/surfboard.svg" style="width:230px;right:-26px;top:40px">
+  <img class="st" src="../theme/kulaydagat/assets/img/stickers/mango.svg" style="width:220px;left:60px;top:230px;transform:rotate(-10deg)">
+  <img class="st" src="../theme/kulaydagat/assets/img/stickers/halo-halo.svg" style="width:200px;right:40px;top:300px;transform:rotate(8deg)">
+  <img class="st" src="../theme/kulaydagat/assets/img/stickers/sampaguita.svg" style="width:190px;left:-20px;bottom:-30px">
+  <img class="st" src="../theme/kulaydagat/assets/img/stickers/calamansi.svg" style="width:180px;right:90px;bottom:-20px;transform:rotate(-12deg)">
+</section>
+
+<!-- 13. Tambayan Coffee: cup photo with the logo sticker -->
+<section id="tambayan-cup">
+  <img class="photo" src="raw/wp-coffee.jpg" style="object-position:30% 50%">
+  <div class="st" style="left:300px;top:420px;width:200px;height:200px;border-radius:50%;background:#1d2b7a;border:8px solid #fff;transform:rotate(-10deg);display:grid;place-items:center;text-align:center">
+    <div><div style="width:84px;height:42px;margin:0 auto 6px;border-radius:84px 84px 0 0;background:#ffd166"></div><div style="font-family:Bagel;font-size:28px;color:#fff5ec">TAMBAYAN</div><div style="font-family:Shan;font-size:14px;font-weight:600;color:#ffd166">coffee</div></div>
+  </div>
+</section>
+
+<!-- 14. Pugo Plant Shop: plant photo with a pot sticker -->
+<section id="pugo-pot">
+  <img class="photo" src="raw/wp-plant.jpg" style="object-position:50% 60%">
+  <img class="st" src="../theme/kulaydagat/assets/img/stickers/calamansi.svg" style="width:150px;left:44px;top:60px;transform:rotate(-12deg)">
+  <div class="st" style="top:64px;background:#fff;border-radius:999px;padding:12px 22px;font-family:Lilita;font-size:28px;white-space:nowrap;color:#1d6b55;transform:rotate(6deg);left:250px">PUGO PLANT SHOP</div>
+</section>
+
+<!-- 15. Café window decal -->
+<section id="cafe-window">
+  <img class="photo" src="raw/wp-cafe.jpg" style="object-position:50% 40%">
+  <div class="st" style="left:50%;top:44px;transform:translateX(-50%) rotate(-4deg);background:#ffb23f;border:7px solid #fff;border-radius:30px;padding:16px 28px;text-align:center">
+    <div style="font-family:Bagel;font-size:40px;color:#1d2b7a;line-height:1">OPEN</div>
+    <div style="font-family:Shan;font-weight:700;font-size:18px;color:#1d2b7a">come in, it's breezy</div>
+  </div>
+</section>
+
+</body></html>
